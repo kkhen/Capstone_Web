@@ -1,43 +1,249 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta
-      name="description"
-      content="Development status page for the PLMUN Augmented Reality Indoor Navigation project."
-    />
-    <meta name="theme-color" content="#000000" />
-    <title>PLMUN AR Indoor Navigation — In Development</title>
-    <link rel="preload" href="assets/indevelopment.gif" as="image" type="image/gif" />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <main class="status-page">
-      <section class="status-card" aria-labelledby="status-heading">
-        <p class="eyebrow">CITCS BSIT Capstone 2</p>
-        <h1 id="status-heading">
-          PLMUN Augmented Reality<br />
-          Indoor Navigation is currently
-        </h1>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="User guide for PLMUN AR Indoor Navigation.">
+  <title>PLMUN AR Indoor Navigation | CITCS Capstone</title>
+  <link rel="icon" type="image/png" href="assets/PLMUN-CITCS.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-search-page="download.html">
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="top">
+    <div class="top-inner">
+      <a class="brand" href="#overview" aria-label="PLMUN documentation home">
+        <img src="assets/PLMUN-CITCS.png" alt="" width="307" height="257">
+        <strong>PLMUN</strong><span>Documentation</span>
+      </a>
+      <div class="top-actions">
+        <button class="button search-trigger" type="button" data-open-search aria-haspopup="dialog" hidden>Search docs <kbd aria-hidden="true">/</kbd></button>
+        <a class="button" href="download.html">Download app</a>
+      </div>
+    </div>
+  </header>
+  <main id="content" tabindex="-1">
+    <article>
+      <div class="landing">
+        <header class="project-hero">
+          <p class="project-context">Pamantasan ng Lungsod ng Muntinlupa · CITCS · BSIT 4T Capstone</p>
+          <h1 id="overview" tabindex="-1">PLMUN <span>AR Indoor Navigation</span></h1>
+          <p class="study-title">Development of a Marker-Based Augmented Reality Mobile Application for Indoor Navigation and Route Guidance with Image Tracking and AR Foundation</p>
+          <p class="project-team"><strong>Developed by</strong> Khen John Vince C. Lamela, John Wilbert B. Basilan, and Alexis A. Carlos</p>
+        </header>
 
-        <img
-          class="development-gif"
-          src="assets/indevelopment.gif"
-          alt="Animated illustration saying In Development"
-          width="645"
-          height="430"
-        />
+        <div class="featured-guide">
+          <div>
+            <h2>Explore the Android app</h2>
+            <p>Find the Android preview, installation details, and guides for maps and AR navigation.</p>
+          </div>
+          <div class="featured-actions">
+            <a class="button primary" href="#android-preview">Android preview <span aria-hidden="true">↓</span></a>
+            <a class="button" href="download.html">Download app <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
 
-        <footer class="project-credits" aria-label="Project members">
-          <p>BSIT 4T</p>
-          <ul>
-            <li>Khen Lamela</li>
-            <li>Alexis Carlos</li>
-            <li>John Wilbert Basilan</li>
-          </ul>
-        </footer>
-      </section>
-    </main>
-  </body>
+        <section class="guide-directory" aria-labelledby="guide-topics">
+          <h2 id="guide-topics" tabindex="-1">Explore the guides</h2>
+          <div class="guide-cards">
+            <div class="guide-card guide-card-wide">
+              <h3><a href="#getting-started">Start navigating <span aria-hidden="true">→</span></a></h3>
+              <p>Set up the Android app and find your first destination on the second through fifth floors.</p>
+              <div class="topic-links">
+                <a href="#download">Install the app</a>
+                <a href="#find-a-room">Find a room</a>
+                <a href="#preview-the-floor">Preview the floor</a>
+              </div>
+            </div>
+            <div class="guide-card">
+              <h3><a href="#scan">Navigate with AR <span aria-hidden="true">→</span></a></h3>
+              <p>Scan the installed floor marker and follow the route in the camera view.</p>
+              <div class="topic-links">
+                <a href="#scan">Scan a floor marker</a>
+                <a href="#navigation">Follow an AR route</a>
+              </div>
+            </div>
+            <div class="guide-card">
+              <h3><a href="#troubleshoot">Get help <span aria-hidden="true">→</span></a></h3>
+              <p>Find answers about camera access, device support, and route alignment.</p>
+              <div class="topic-links">
+                <a href="#privacy">Privacy and safety</a>
+                <a href="#camera-permission">Camera permission</a>
+                <a href="#marker-not-recognized">Marker issues</a>
+              </div>
+            </div>
+            <div class="guide-card">
+              <h3><a href="#technology">System design <span aria-hidden="true">→</span></a></h3>
+              <p>See how AR Foundation places the floor model and how Unity calculates and displays a route.</p>
+              <div class="topic-links">
+                <a href="#technology">Tracking and routing</a>
+                <a href="#preview-the-floor">Floor map</a>
+              </div>
+            </div>
+            <div class="guide-card">
+              <h3><a href="#project">Capstone project <span aria-hidden="true">→</span></a></h3>
+              <p>Read why we built the app and which areas of the PLMUN main building it covers.</p>
+              <div class="topic-links">
+                <a href="#about">Purpose and coverage</a>
+                <a href="#overview">Study title and team</a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <div class="layout">
+        <aside class="sidebar" aria-label="Documentation sections">
+          <details open id="guide-menu">
+            <summary>User manual</summary>
+            <div class="topic-filter" hidden>
+              <label for="topic-query" class="visually-hidden">Filter manual topics</label>
+              <input id="topic-query" type="search" placeholder="Filter topics" autocomplete="off">
+              <p role="status" class="topic-status" hidden>No matching topics.</p>
+            </div>
+            <nav aria-label="User manual">
+              <a href="#overview">Project overview</a>
+              <a href="#android-preview">Android preview</a>
+              <a href="#download">Download and install</a>
+              <a href="#getting-started">Start navigating</a>
+              <a href="#room-maps">Find a room and open its map</a>
+              <a href="#scan">Scan a floor marker</a>
+              <a href="#navigation">Follow an AR route</a>
+              <a href="#privacy">Privacy and safety</a>
+              <a href="#troubleshoot">Troubleshooting</a>
+              <a href="#technology">System design</a>
+              <a href="#project">Project background</a>
+            </nav>
+          </details>
+        </aside>
+        <div class="guide-content">
+          <section aria-labelledby="android-preview">
+            <h2 id="android-preview" tabindex="-1">Android app preview</h2>
+            <div class="callout" data-capture-notice>
+              <strong>Android captures are unavailable.</strong>
+              <a href="#getting-started">Read the setup guide</a> or <a href="#preview-the-floor">view the illustrated second-floor plan</a>.
+            </div>
+            <p data-capture-intro hidden>Screenshots and stills from the team’s Android testing. Select a capture to enlarge it.</p>
+            <div class="capture-gallery" data-capture-gallery hidden></div>
+          </section>
+
+          <section aria-labelledby="download">
+            <h2 id="download" tabindex="-1">Download and install</h2>
+            <div class="release">
+              <strong>Android app</strong>
+              <p>The final APK is pending. See the <a href="download.html">Android download page</a> for release status and device requirements.</p>
+            </div>
+          </section>
+
+          <section aria-labelledby="getting-started">
+            <h2 id="getting-started" tabindex="-1">Start navigating</h2>
+            <ol>
+              <li>Open the app and read the Privacy &amp; Safety notice.</li>
+              <li>Choose a room from the list or type its name or number.</li>
+              <li>Check the room’s floor in the destination dialog. Open its map to see where it is, or choose <strong>Start AR navigation</strong> for directions.</li>
+              <li>If Android requests camera permission, allow it to use AR. Use the installed marker on the floor named in the app.</li>
+            </ol>
+            <div data-figures="getting-started"></div>
+          </section>
+
+          <section aria-labelledby="room-maps">
+            <h2 id="room-maps" tabindex="-1">Find a room and open its map</h2>
+            <h3 id="find-a-room" tabindex="-1">Find a destination</h3>
+            <p>Type the first part of a name or room number to see suggestions. For example, try <strong>22</strong> for rooms numbered in the 220s or <strong>CR</strong> to find restroom destinations. Choose the result with the floor you need.</p>
+            <div data-figures="search"></div>
+            <h3 id="preview-the-floor" tabindex="-1">Preview the floor</h3>
+            <p>Open the room’s map before enabling AR. The preview locates your selected room on the floor plan. Tap the minimap to expand it. Drag to pan, pinch or use the zoom controls, and use <strong>Fit floor</strong> in map preview to return to the full floor.</p>
+            <div data-figures="map"></div>
+            <figure class="floor-example">
+              <a href="assets/second-floor-plan.png" aria-label="Enlarge the second-floor map illustration"><img src="assets/second-floor-plan.png" width="1023" height="758" loading="lazy" alt="Second-floor map illustration showing room labels, hallways, restrooms, an elevator and a marked step."></a>
+              <figcaption>Second-floor map illustration generated from the floor model. Tap or click to enlarge.</figcaption>
+            </figure>
+          </section>
+
+          <section aria-labelledby="scan">
+            <h2 id="scan" tabindex="-1">Scan a floor marker</h2>
+            <ol>
+              <li>Choose your destination first and go to the floor the app shows.</li>
+              <li>Start AR navigation. Close the expanded map or keyboard if the scan frame is hidden.</li>
+              <li>Stop walking and face the installed marker directly. Keep the <strong>whole QR code</strong> inside the frame and hold the phone steady for a moment.</li>
+              <li>If the app asks you to move closer, move close enough for the pattern to be clear while keeping all four corners in view. Adjust your position to avoid glare or shadows.</li>
+              <li>Wait for the app to confirm the floor and show the route before walking.</li>
+            </ol>
+            <p>Scan the marker where it is installed. Its position and orientation help align the app’s floor model with the building.</p>
+            <div data-figures="scan"></div>
+          </section>
+
+          <section aria-labelledby="navigation">
+            <h2 id="navigation" tabindex="-1">Follow an AR route</h2>
+            <p>The line in the camera view guides you to the selected room. The minimap shows your position and route during AR navigation. If you pan the expanded map, tap <strong>Center me</strong> to return to your position.</p>
+            <p>You can select another destination on the same floor while that floor is still active. Routes stay on one floor. For a room upstairs or downstairs, use the building signs to reach that floor, then follow the app’s scanning instructions.</p>
+            <div data-figures="navigation"></div>
+          </section>
+
+          <section aria-labelledby="privacy">
+            <h2 id="privacy" tabindex="-1">Privacy and safety</h2>
+            <p>The app uses the camera to recognize floor markers and track your position during AR navigation. Opening the minimap during AR keeps the camera active. Choose <strong>Map only</strong> from Privacy &amp; Safety to turn off the camera and continue using maps. <a href="https://developers.google.com/ar/develop/play-safety-label">Read how Google Play Services for AR handles data</a>.</p>
+            <p>Watch for actual steps and obstacles, and stop walking before examining the screen closely. The app can warn about mapped hazards along the current route. Temporary obstacles may be absent from the map. If a route disagrees with the building, follow posted signs or ask campus staff. Follow official instructions in an emergency.</p>
+            <div data-figures="privacy"></div>
+          </section>
+
+          <section aria-labelledby="troubleshoot">
+            <h2 id="troubleshoot" tabindex="-1">Troubleshooting</h2>
+            <div class="faq">
+              <details><summary id="camera-permission">The camera is off or permission was denied</summary><p>Use the map, or choose AR again and follow the Android permission prompt. The app can direct you to Android Settings if permission requests are blocked.</p></details>
+              <details><summary id="unsupported-ar">The phone does not support AR</summary><p>Use Map only if you have the app installed. Check the <a href="download.html#requirements">device requirements</a> before using AR on another phone.</p></details>
+              <details><summary id="marker-not-recognized">The marker is visible but the app hasn’t accepted it</summary><p>Compare the floor in the destination dialog with the building signs. Use the installed marker on that floor, face it directly, avoid glare, and hold still with all four corners visible inside the scan frame.</p></details>
+              <details><summary id="route-alignment">The route appears out of alignment</summary><p>Stop and check the room, floor, and actual hallway. Use the map, building signs, or ask campus staff for directions if the display conflicts with your surroundings.</p></details>
+              <details><summary id="route-unavailable">No route appears after scanning</summary><p>Check that the app accepted the scan and shows the floor of your selected room. If the route is still unavailable, open the room’s map or ask campus staff for directions.</p></details>
+            </div>
+          </section>
+
+          <section aria-labelledby="technology">
+            <h2 id="technology" tabindex="-1">System design</h2>
+            <p>Unity and C# power the Android app. The app builds its room list from destinations authored in Unity floor prefabs, so users can choose a room before they scan. AR Foundation and ARCore recognize a registered marker by its image pattern. The app uses that tracked pose and the floor’s authored marker origin to place the floor model with an AR anchor.</p>
+            <p>Unity calculates the route on the floor’s baked NavMesh, and a LineRenderer draws it in the camera view. A separate top-down camera renders the minimap from its own floor prefab, where room, hallway, and hazard labels are displayed.</p>
+          </section>
+
+          <section aria-labelledby="project">
+            <h2 id="project" tabindex="-1">Project background</h2>
+            <h3 id="about" tabindex="-1">About the app</h3>
+            <p>We developed PLMUN AR Indoor Navigation to help students, staff, and visitors reach classrooms, offices, and facilities when general signs leave them unsure where to go. The app covers selected destinations on the second through fifth floors of the PLMUN main building.</p>
+            <aside class="callout"><strong>Arrived here by scanning a QR?</strong> Your phone’s camera can open this website from a QR link. To start AR directions, open the installed app and scan the floor’s registered marker from inside the app.</aside>
+          </section>
+        </div>
+        <aside class="contents" aria-label="On this page">
+          <p>On this page</p>
+          <nav aria-label="Page sections" data-toc>
+            <a href="#android-preview">Android preview</a>
+            <a href="#download">Download and install</a>
+            <a href="#getting-started">Start navigating</a>
+            <a href="#room-maps">Find a room and open its map</a>
+            <a href="#scan">Scan a floor marker</a>
+            <a href="#navigation">Follow an AR route</a>
+            <a href="#privacy">Privacy and safety</a>
+            <a href="#troubleshoot">Troubleshooting</a>
+            <a href="#technology">System design</a>
+            <a href="#project">Project background</a>
+          </nav>
+        </aside>
+      </div>
+    </article>
+    <footer class="site-footer">Pamantasan ng Lungsod ng Muntinlupa · College of Information Technology and Computer Studies</footer>
+  </main>
+  <dialog id="search-dialog" aria-labelledby="search-title">
+    <div class="dialog-heading"><h2 id="search-title">Search documentation</h2><button type="button" class="button" data-close-search>Close</button></div>
+    <label for="search-box" class="visually-hidden">Search documentation</label>
+    <input id="search-box" type="search" placeholder="Search rooms, QR scanning or maps" autocomplete="off" autofocus>
+    <p id="search-status" role="status"></p>
+    <ul id="search-results"></ul>
+  </dialog>
+  <dialog id="image-dialog" aria-labelledby="figure-description">
+    <div class="dialog-heading"><p id="figure-description"></p><button type="button" class="button" data-close-image autofocus>Close</button></div>
+    <img alt="">
+    <a class="image-original" data-original-image target="_blank" rel="noopener">Open original image</a>
+  </dialog>
+  <p class="copy-status" role="status"></p>
+  <script src="screenshots.js" defer></script>
+  <script src="manual.js" defer></script>
+</body>
 </html>
