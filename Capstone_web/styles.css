@@ -81,7 +81,10 @@ li + li { margin-top: .5rem; }
 .callout strong { display: block; margin-bottom: .2rem; }
 .release p { margin: .25rem 0 0; }
 figure { margin: 1.2rem 0; }
-.floor-example { max-width: 49rem; }
+.release .button { margin-top: .75rem; }
+.checksum { font-size: .8125rem; color: var(--muted); overflow-wrap: anywhere; }
+.install-figures { display: flex; flex-wrap: wrap; gap: 1rem; }
+.install-figures figure { flex: 1 1 12rem; max-width: 16rem; margin: 0; }
 figure img { display: block; max-width: 100%; height: auto; border: 1px solid var(--border); border-radius: .45rem; }
 figcaption { font-size: .875rem; color: var(--muted); margin-top: .45rem; }
 footer { padding: 1.5rem 0 2rem; font-size: .875rem; color: var(--muted); }

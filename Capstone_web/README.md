@@ -19,10 +19,10 @@ Khen John Vince C. Lamela, John Wilbert B. Basilan, and Alexis A. Carlos
 ## What the site covers
 
 - Choose a destination, preview its floor map, scan an installed marker, and follow an AR route.
-- Browse screenshots and stills from the team’s Android tests, including the room dialog, expanded map, scan guide, and live route.
+- Browse screenshots from the team’s Android tests, including room search, the floor maps, the scan guide, and the live route.
 - Read about camera access, safety, troubleshooting, and the system design.
 
-The final Android APK is pending. Device requirements and installation guidance are available on the [download page](https://plmun-ar-capstone.vercel.app/download).
+Download the Android APK (v0.1.0) and read the device requirements and installation steps on the [download page](https://plmun-ar-capstone.vercel.app/download).
 
 ## Run locally
 
@@ -40,7 +40,7 @@ Open the [manual](http://127.0.0.1:8000/) or the [Android download page](http://
 | File | Purpose |
 | --- | --- |
 | [index.html](index.html) | Homepage and user manual |
-| [download.html](download.html) | Android release status, requirements, and installation |
+| [download.html](download.html) | Android APK download, requirements, and installation |
 | [styles.css](styles.css) | Responsive layout and theme |
 | [manual.js](manual.js) | Search, navigation, section links, and image viewer |
 | [screenshots.js](screenshots.js) | Captures displayed in the preview gallery and guide |
